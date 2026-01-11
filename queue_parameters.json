@@ -1,0 +1,9 @@
+{
+    "lambda_rate": 0.006547200749590068,
+    "mu_rate": 0.0015112723615593815,
+    "lambda_per_hour": 23.569922698524245,
+    "mu_per_hour": 5.440580501613773,
+    "mean_inter_arrival_seconds": 152.737030411449,
+    "mean_service_duration_seconds": 661.6940966009373,
+    "total_customers": 559
+}
